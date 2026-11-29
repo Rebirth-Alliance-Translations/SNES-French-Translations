@@ -1,7 +1,6 @@
 <p align="center">
-  <img src="banner.png" alt="Chrono Trigger - 30e anniversaire Gold" width="100%">
+  <img src="https://rebirth-alliance-translations.com/wp-content/uploads/2026/11/chrono-trigger-03.webp" alt="Chrono Trigger – 30e anniversaire Gold" width="100%">
 </p>
-
 
 # Chrono Trigger – 30e anniversaire Gold
 
