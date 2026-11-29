@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="banner.png" alt="Chrono Trigger - 30e anniversaire Gold" width="100%">
+</p>
+
+
 # Chrono Trigger – 30e anniversaire Gold
 
 **Traduction française – Super Nintendo**
