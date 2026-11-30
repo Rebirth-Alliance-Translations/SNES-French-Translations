@@ -48,13 +48,35 @@ Le patch de traduction française est disponible gratuitement.
 [**Télécharger le patch IPS — Édition française 2026**](https://github.com/Rebirth-Alliance-Translations/SNES-French-Translations/releases/tag/prophets-guile-fr-2026)
 
 
+
+## ROM de référence
+
+Le patch doit être appliqué sur la ROM originale
+japonaise de Chrono Trigger, sans en-tête.
+
+| Paramètre | Valeur |
+|---|---|
+| ROM | Chrono Trigger (Japan).sfc |
+| Région | NTSC-J |
+| Taille | 4 194 304 octets (4 Mio) |
+| En-tête | Aucun (Headerless) |
+| CRC32 | `4D014C20` |
+| MD5 | `9d56fb54af198d43dcd62550767999df` |
+
+**SHA-256 :**
+
+`0938ff33f5bab359e383bb5499f4fcc2a488fe49747026db355c2d3d5c7c2fdb`
+
 ## Installation
 
-1. Munissez-vous de la ROM de référence compatible.
-2. Téléchargez le patch IPS.
-3. Utilisez Floating IPS (FLIPS) pour appliquer
-   le patch.
-4. Lancez votre jeu avec un émulateur compatible.
+1. Munissez-vous de la ROM japonaise originale.
+2. Vérifiez sa compatibilité avec les informations ci-dessus.
+3. Téléchargez le patch IPS.
+4. Appliquez le patch avec Floating IPS (FLIPS).
+5. Lancez le jeu avec un émulateur compatible.
+
+Bonne aventure au royaume de Zeal !
+
 
 ## Remerciements
 
