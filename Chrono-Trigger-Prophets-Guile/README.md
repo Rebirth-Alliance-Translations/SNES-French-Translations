@@ -40,10 +40,13 @@ de révision et de correction afin de proposer
 une expérience agréable et immersive, dans le
 respect de l'univers de Chrono Trigger.
 
+
 ## Téléchargement
 
-Le patch de traduction française est disponible
-gratuitement dans la rubrique Releases.
+Le patch de traduction française est disponible gratuitement.
+
+[**Télécharger le patch IPS — Édition française 2026**](https://github.com/Rebirth-Alliance-Translations/SNES-French-Translations/releases/tag/prophets-guile-fr-2026)
+
 
 ## Installation
 
