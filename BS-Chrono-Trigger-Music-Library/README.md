@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" width="100%">
+  <img src="Biblioth%C3%A8que%20musicale%20de%20Chrono%20Trigger.png" width="100%">
 </p>
 
 # BS Chrono Trigger – Music Library
