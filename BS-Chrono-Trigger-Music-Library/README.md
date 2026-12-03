@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="bs-chrono-banner.webp" alt="BS Chrono Trigger – Music Library – Édition française 2026" width="100%">
+  <img src="https://rebirth-alliance-translations.com/wp-content/uploads/2026/12/bs-chrono-banner.webp" alt="BS Chrono Trigger – Music Library – Édition française 2026" width="100%">
 </p>
 
 # BS Chrono Trigger – Music Library
